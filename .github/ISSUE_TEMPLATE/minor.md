@@ -2,7 +2,7 @@
 name: Minor Change
 about: A small, self-evident task (rename, fix, tweak)
 title: "[short imperative description]"
-labels: agent-ready, minor
+labels: agent-ready, minor, model:haiku
 ---
 
 ## What

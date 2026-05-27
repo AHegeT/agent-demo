@@ -2,7 +2,7 @@
 name: Feature / Change
 about: A task with enough context for the agent to implement autonomously
 title: "[short imperative description]"
-labels: agent-ready
+labels: agent-ready, model:sonnet
 ---
 
 ## What
